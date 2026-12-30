@@ -82,7 +82,7 @@ function burst() {
     dx: (Math.random() - .5) * 18, dy: -Math.random() * 15 - 2,
     a: Math.random() * 6, c: colors[i % 5]
   });
-  if (!running) { running = true; draw(); }
+  if (!running) { running = true; draw(); }#new
 }
 function draw() {
   ctx.clearRect(0, 0, cv.width, cv.height);
